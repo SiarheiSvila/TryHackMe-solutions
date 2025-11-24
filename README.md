@@ -1,2 +1,4 @@
 # TryHackMe-solutions
-Solutions for https://tryhackme.com/dashboard
+Solutions for https://tryhackme.com/
+
+
