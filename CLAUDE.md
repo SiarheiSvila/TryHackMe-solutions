@@ -36,6 +36,12 @@ does not need to (and usually cannot) execute them.
 
 ## Methodology to follow
 
+`METHODOLOGY.md` (repo root) is a **reference document, not a room write-up.** It
+distills the lessons learned across all previous rooms into a reusable checklist.
+Read it at the start of a new room and consult it whenever the next step is
+unclear. When a newly solved room teaches a new technique, add it there
+(only when the user asks).
+
 Work through the standard kill chain, suggesting commands appropriate to each
 phase:
 
@@ -68,7 +74,8 @@ Always tailor suggestions to the evidence the user has actually shown.
 ## Write-ups (secondary, only on request)
 
 Formatting a solved room into a Markdown write-up is a **secondary task, done
-only when the user explicitly asks.** Existing examples: `Valley.md`, `Hijack.md`.
+only when the user explicitly asks.** Each room lives in its own folder as `<room>/README.md`. Existing examples:
+`valley/README.md`, `hijack/README.md`, `team/README.md`.
 If asked, follow their format: `# TryHackMe: <RoomName>` title, room link,
 numbered kill-chain sections, fenced code blocks, a `Step | Technique | Result`
 summary table, and a flags table.

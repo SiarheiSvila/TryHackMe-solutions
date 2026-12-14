@@ -7,4 +7,4 @@ Solutions for https://tryhackme.com/
 - [Valley](valley/README.md)
 
 ## Reference
-- [Methodology](methodology/README.md) — reusable CTF / boot2root checklist
+- [Methodology](METHODOLOGY.md) — reusable CTF / boot2root checklist
